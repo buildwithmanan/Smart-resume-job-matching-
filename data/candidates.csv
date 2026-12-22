@@ -1,0 +1,25 @@
+candidate_id,headline,location,experience_years,education,skills,summary
+CAND-001,CS Graduate - Python Developer,Lahore,1,BS Computer Science,python; git; sql; html,Recent graduate who built two Flask projects and enjoys backend work.
+CAND-002,Aspiring Data Analyst,Karachi,1,BS Statistics,sql; excel; pandas; statistics,Comfortable cleaning data in pandas and presenting findings in Excel.
+CAND-003,ML Enthusiast,Faisalabad,0,BS Computer Science,python; scikit-learn; pandas; machine learning,Final-year student with course projects in classification and clustering.
+CAND-004,Frontend Developer,Islamabad,2,BS Software Engineering,html; css; javascript; react,Two years building responsive marketing sites and dashboards.
+CAND-005,Backend Developer,Remote,3,BS Computer Science,python; fastapi; postgresql; rest api,Shipped FastAPI services for a logistics startup.
+CAND-006,BI Analyst,Lahore,2,BBA,power bi; sql; excel; data visualization,Builds Power BI dashboards for sales and inventory teams.
+CAND-007,AI Engineer,Karachi,3,MS Data Science,python; nlp; embeddings; machine learning,Worked on semantic search for a document management product.
+CAND-008,QA Tester,Faisalabad,1,BS Information Technology,manual testing; test cases; jira,Detail-oriented tester learning Selenium automation.
+CAND-009,DevOps Engineer,Remote,3,BS Computer Engineering,linux; docker; aws; ci/cd,Automates deployments and monitors cloud infrastructure.
+CAND-010,Data Scientist,Karachi,4,MS Statistics,python; statistics; machine learning; sql,Built churn and fraud models for financial services data.
+CAND-011,Flutter Developer,Lahore,2,BS Software Engineering,flutter; dart; git; rest api,Published two Flutter apps for local retail businesses.
+CAND-012,NLP Researcher,Islamabad,2,MS Computer Science,python; transformers; pytorch; nlp,Research on Urdu text classification with transformer models.
+CAND-013,Database Administrator,Rawalpindi,4,BS Computer Science,postgresql; sql; database design; linux,Manages production databases and query optimisation.
+CAND-014,Junior Data Engineer,Multan,1,BS Data Science,python; etl; sql; pandas,Built ETL pipelines from public APIs during an internship.
+CAND-015,UI/UX Designer,Lahore,2,BFA Graphic Design,figma; ui design; prototyping,Designs mobile-first interfaces and interactive prototypes.
+CAND-016,Cybersecurity Analyst,Islamabad,2,BS Cyber Security,network security; linux; siem,SOC analyst experienced with alert triage and reporting.
+CAND-017,Full Stack Developer,Karachi,3,BS Computer Science,react; node.js; mongodb; javascript,Builds complete web products from database to interface.
+CAND-018,Computer Vision Engineer,Lahore,3,MS Artificial Intelligence,python; opencv; pytorch; deep learning,Developed defect-detection models for factory images.
+CAND-019,Support Specialist,Multan,1,BA,communication; troubleshooting; ticketing,Friendly support agent with strong problem-solving skills.
+CAND-020,Associate Product Manager,Remote,1,BBA Marketing,user research; analytics; communication; excel,Runs user interviews and tracks product metrics.
+CAND-021,MLOps Engineer,Remote,5,BS Computer Science,kubernetes; docker; mlops; python,Deploys and monitors ML models at scale.
+CAND-022,Reporting Analyst,Faisalabad,1,BCom,excel; reporting; sql; attention to detail,Prepares accurate weekly reports for a trading company.
+CAND-023,Automation Engineer,Karachi,2,BS Software Engineering,python; selenium; scripting; git,Automates browser testing and data-entry workflows.
+CAND-024,Data Trainee Candidate,Lahore,0,BS Economics,excel; statistics; sql; python,Fresh graduate eager to start a career in data.

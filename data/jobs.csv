@@ -1,0 +1,25 @@
+job_id,title,company,location,experience_level,skills,description
+JOB-001,Junior Python Developer,TechNova,Lahore,Entry,python; git; sql; rest api,Build and maintain Python services and REST APIs for a growing product team.
+JOB-002,Data Analyst,DataBridge,Karachi,Entry,sql; excel; pandas; data visualization,Clean business data and build dashboards that help managers track sales.
+JOB-003,Machine Learning Intern,AI Labs PK,Remote,Internship,python; pandas; scikit-learn; statistics,Support the ML team with data preparation and baseline classification models.
+JOB-004,Frontend Developer,WebCraft,Islamabad,Entry,html; css; javascript; react,Turn Figma designs into responsive React pages for client websites.
+JOB-005,Backend Developer (FastAPI),CloudServe,Remote,Mid,python; fastapi; postgresql; docker,Design and ship FastAPI microservices backed by PostgreSQL.
+JOB-006,Business Intelligence Analyst,InsightWorks,Lahore,Mid,sql; power bi; excel; data modeling,Model warehouse data and publish Power BI reports for operations teams.
+JOB-007,AI Engineer,NeuralNest,Karachi,Mid,python; machine learning; nlp; embeddings,Build semantic search features using embeddings and ranking models.
+JOB-008,QA Engineer,QualityFirst,Faisalabad,Entry,manual testing; test cases; jira; selenium,Write test cases and automate regression checks for web applications.
+JOB-009,DevOps Engineer,InfraStack,Remote,Mid,linux; docker; ci/cd; aws,Own CI/CD pipelines and keep cloud deployments reliable.
+JOB-010,Data Scientist,Finlytics,Karachi,Mid,python; statistics; machine learning; sql,Analyse transaction data and build fraud detection models.
+JOB-011,Mobile App Developer,AppSprint,Lahore,Entry,flutter; dart; rest api; git,Develop cross-platform Flutter apps for retail clients.
+JOB-012,NLP Engineer,LinguaTech,Islamabad,Mid,python; nlp; transformers; pytorch,Fine-tune transformer models for Urdu and English text classification.
+JOB-013,Database Administrator,DataVault,Rawalpindi,Mid,sql; postgresql; database design; backup,"Administer PostgreSQL databases, backups, and query performance."
+JOB-014,Junior Data Engineer,PipelinePro,Remote,Entry,python; sql; etl; pandas,Build ETL jobs that move data from APIs into the warehouse.
+JOB-015,UI/UX Designer,DesignDen,Lahore,Entry,figma; ui design; prototyping; user research,Design clean interfaces and test prototypes with real users.
+JOB-016,Cybersecurity Analyst,SecureNet,Islamabad,Entry,network security; linux; siem; incident response,Monitor alerts and help investigate security incidents.
+JOB-017,Full Stack Developer,StartupHub,Karachi,Mid,javascript; react; node.js; mongodb,Ship features end to end across a React and Node.js stack.
+JOB-018,Computer Vision Engineer,VisionaryAI,Lahore,Mid,python; opencv; deep learning; pytorch,Build image inspection models for manufacturing quality control.
+JOB-019,Technical Support Specialist,HelpDesk Co,Multan,Entry,communication; troubleshooting; ticketing; windows,"Resolve customer technical issues by phone, chat, and email."
+JOB-020,Product Manager (Associate),Productly,Remote,Entry,product roadmap; user research; analytics; communication,Work with engineers and designers to prioritise the product roadmap.
+JOB-021,ML Platform Engineer,ModelOps,Remote,Senior,python; docker; kubernetes; mlops,Run model serving infrastructure and monitoring for ML products.
+JOB-022,Excel Reporting Analyst,TradeMetrics,Faisalabad,Entry,excel; sql; reporting; attention to detail,Prepare weekly sales and inventory reports for management.
+JOB-023,Python Automation Engineer,AutoFlow,Karachi,Mid,python; selenium; scripting; rest api,Automate repetitive business workflows with Python scripts.
+JOB-024,Graduate Trainee - Data,BankData,Lahore,Entry,sql; python; excel; statistics,"Rotational trainee role across data, risk, and reporting teams."
