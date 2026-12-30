@@ -1,0 +1,3 @@
+Synthetic Candidate A — Data Scientist
+Skills: Py, python3, ML, machine learning, Pandas, SQL, Postgres.
+Built ETL pipelines with Apache Spark and Airflow. Docker and K8s basics.

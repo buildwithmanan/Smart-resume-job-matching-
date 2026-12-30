@@ -1,0 +1,3 @@
+Synthetic Candidate C — Backend Engineer
+Java, Spring Boot, PostgreSQL, Redis, Kafka, microservices.
+CI/CD with Jenkins, deployed on AWS using Terraform.

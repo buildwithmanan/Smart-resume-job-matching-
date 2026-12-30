@@ -1,0 +1,3 @@
+Synthetic Candidate E — DevOps Engineer
+Linux, Bash, Docker, Kubernetes (K8s), Azure, GCP, CI-CD.
+Monitoring with Elasticsearch; strong testing habits with pytest.
