@@ -1,0 +1,13 @@
+{
+  "total_candidates": 5,
+  "total_skill_mentions": 13,
+  "matched_skill_mentions": 12,
+  "percent_skills_matched": 92.31,
+  "unknown_skills": [
+    {
+      "skill": "underwater basket weaving",
+      "count": 1
+    }
+  ],
+  "flagged_records": 3
+}
