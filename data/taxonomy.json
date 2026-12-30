@@ -1,0 +1,279 @@
+{
+  "agile": [
+    "scrum",
+    "agile methodology"
+  ],
+  "angular": [
+    "angularjs",
+    "angular.js"
+  ],
+  "apache-airflow": [
+    "airflow"
+  ],
+  "apache-kafka": [
+    "kafka"
+  ],
+  "apache-spark": [
+    "spark",
+    "pyspark"
+  ],
+  "aws": [
+    "amazon web services"
+  ],
+  "azure": [
+    "microsoft azure"
+  ],
+  "ci-cd": [
+    "cicd",
+    "continuous integration",
+    "continuous delivery"
+  ],
+  "communication": [
+    "communications",
+    "verbal communication"
+  ],
+  "computer-vision": [
+    "cv",
+    "computer vision",
+    "image processing"
+  ],
+  "cpp": [
+    "c++",
+    "cplusplus"
+  ],
+  "csharp": [
+    "c#",
+    "c sharp"
+  ],
+  "css": [
+    "css3"
+  ],
+  "data-analysis": [
+    "data analytics",
+    "analytics"
+  ],
+  "data-engineering": [
+    "data engineer"
+  ],
+  "data-warehousing": [
+    "data warehouse",
+    "data warehousing"
+  ],
+  "deep-learning": [
+    "dl",
+    "deep learning",
+    "neural networks"
+  ],
+  "django": [
+    "django rest framework",
+    "drf"
+  ],
+  "docker": [
+    "containers",
+    "containerization"
+  ],
+  "dotnet": [
+    ".net",
+    "asp.net",
+    "dotnet core"
+  ],
+  "elasticsearch": [
+    "elastic search",
+    "es"
+  ],
+  "etl": [
+    "etl pipelines",
+    "extract transform load"
+  ],
+  "excel": [
+    "ms excel",
+    "microsoft excel",
+    "spreadsheets"
+  ],
+  "express": [
+    "expressjs",
+    "express.js"
+  ],
+  "fastapi": [
+    "fast api"
+  ],
+  "flask": [
+    "flask api"
+  ],
+  "git": [
+    "github",
+    "version control"
+  ],
+  "go": [
+    "golang"
+  ],
+  "google-cloud": [
+    "gcp",
+    "google cloud platform"
+  ],
+  "graphql": [
+    "graph ql"
+  ],
+  "hadoop": [
+    "hdfs",
+    "apache hadoop"
+  ],
+  "html": [
+    "html5"
+  ],
+  "java": [
+    "core java"
+  ],
+  "javascript": [
+    "js",
+    "ecmascript"
+  ],
+  "jenkins": [
+    "jenkins ci"
+  ],
+  "kotlin": [
+    "kotlin android"
+  ],
+  "kubernetes": [
+    "k8s"
+  ],
+  "laravel": [
+    "laravel php"
+  ],
+  "linux": [
+    "linux shell",
+    "bash",
+    "shell scripting"
+  ],
+  "machine-learning": [
+    "ml",
+    "machine learning"
+  ],
+  "microservices": [
+    "micro services",
+    "microservice architecture"
+  ],
+  "mongodb": [
+    "mongo",
+    "mongo db"
+  ],
+  "mysql": [
+    "my sql"
+  ],
+  "natural-language-processing": [
+    "nlp",
+    "natural language processing"
+  ],
+  "next-js": [
+    "nextjs",
+    "next.js"
+  ],
+  "nodejs": [
+    "node",
+    "node.js",
+    "node js"
+  ],
+  "numpy": [
+    "np"
+  ],
+  "pandas": [
+    "pd"
+  ],
+  "php": [
+    "php8"
+  ],
+  "postgresql": [
+    "postgres",
+    "psql"
+  ],
+  "power-bi": [
+    "powerbi",
+    "power bi"
+  ],
+  "python": [
+    "py",
+    "python3",
+    "py3"
+  ],
+  "pytorch": [
+    "torch",
+    "py torch"
+  ],
+  "r": [
+    "r programming"
+  ],
+  "react": [
+    "reactjs",
+    "react.js",
+    "react js"
+  ],
+  "redis": [
+    "redis cache"
+  ],
+  "redux": [
+    "redux toolkit"
+  ],
+  "rest-api": [
+    "rest",
+    "restful",
+    "restful api"
+  ],
+  "ruby": [
+    "ruby on rails",
+    "rails"
+  ],
+  "rust": [
+    "rustlang"
+  ],
+  "scala": [
+    "scala jvm"
+  ],
+  "scikit-learn": [
+    "sklearn",
+    "scikit learn"
+  ],
+  "spring-boot": [
+    "spring boot",
+    "spring"
+  ],
+  "sql": [
+    "structured query language"
+  ],
+  "sqlite": [
+    "sqlite3"
+  ],
+  "statistics": [
+    "stats",
+    "statistical analysis"
+  ],
+  "swift": [
+    "swift ios"
+  ],
+  "tableau": [
+    "tableau desktop"
+  ],
+  "tailwind-css": [
+    "tailwind",
+    "tailwindcss"
+  ],
+  "tensorflow": [
+    "tf",
+    "tensor flow"
+  ],
+  "terraform": [
+    "iac",
+    "infrastructure as code"
+  ],
+  "testing": [
+    "unit testing",
+    "pytest",
+    "test automation"
+  ],
+  "typescript": [
+    "ts"
+  ],
+  "vue": [
+    "vuejs",
+    "vue.js"
+  ]
+}
